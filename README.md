@@ -2,6 +2,8 @@
 
 An end-to-end Machine Learning pipeline designed to predict optimal surge pricing multipliers for a Gig Marketplace (DoItForMe). This project focuses on **Reproducibility**, **Data Versioning**, and **Experiment Tracking**.
 
+**On this page** · [Tech Stack](#-tech-stack) · [The Problem](#-the-problem) · [How to Run locally](#️-how-to-run-locally) · [MLOps Workflow](#-mlops-workflow)
+
 ## 🛠 Tech Stack
 * **Modeling:** XGBoost, Scikit-Learn
 * **Data Versioning:** DVC (Data Version Control)
@@ -19,7 +21,7 @@ In a real-time gig economy, demand fluctuates based on weather, time, and supply
 
 1.  **Clone the Repo**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/dynamic-pricing-mlops.git](https://github.com/YOUR_USERNAME/dynamic-pricing-mlops.git)
+    git clone https://github.com/LakshyaBetala/dynamic-pricing-mlops.git
     cd dynamic-pricing-mlops
     ```
 
